@@ -1,0 +1,5 @@
+# Personal data that stow would otherwise pick up: browser cookies and history, mail accounts.
+elinks/.config/elinks/cookies
+elinks/.config/elinks/globhist
+elinks/.config/elinks/gotohist
+aerc/.config/aerc/accounts.conf
