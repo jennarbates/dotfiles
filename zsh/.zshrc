@@ -47,7 +47,18 @@ function y() {
 	rm -f -- "$tmp"
 }
 
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+# fzf: Ctrl-R fuzzy history, Ctrl-T file search
+if [ -f ~/.fzf.zsh ]; then
+  source ~/.fzf.zsh
+elif command -v fzf >/dev/null; then
+  source <(fzf --zsh)
+fi
+
+# zoxide: `z <name>` jumps to frequent folders
+command -v zoxide >/dev/null && eval "$(zoxide init zsh)"
+
+# eza: file listings with icons
+command -v eza >/dev/null && alias ll="eza -la --icons --git"
 
 export PATH="$PATH:$HOME/.cargo/bin"
 export XDG_CONFIG_HOME="$HOME/.config"
