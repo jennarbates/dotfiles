@@ -3,3 +3,6 @@ elinks/.config/elinks/cookies
 elinks/.config/elinks/globhist
 elinks/.config/elinks/gotohist
 aerc/.config/aerc/accounts.conf
+
+# macOS junk
+.DS_Store

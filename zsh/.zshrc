@@ -5,18 +5,20 @@ export XDG_CONFIG_HOME="$HOME/.config"
 # Force a blinking block cursor on startup
 echo -ne '\e[2 q'
 
-export PATH=/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Applications/iTerm.app/Contents/Resources/utilities:/opt/homebrew/bin:/opt/homebrew/bin
+# Homebrew (Apple Silicon or Intel)
+if [ -x /opt/homebrew/bin/brew ]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+elif [ -x /usr/local/bin/brew ]; then
+  eval "$(/usr/local/bin/brew shellenv)"
+fi
 
-eval "$(/opt/homebrew/bin/brew shellenv)"
+# pipx and other user-installed tools
+export PATH="$PATH:$HOME/.local/bin"
 
-eval "$(/opt/homebrew/bin/brew shellenv)"
+command -v starship >/dev/null && eval "$(starship init zsh)"
 
-# Created by `pipx` on 2025-11-20 12:25:46
-export PATH="$PATH:/Users/jennabates/.local/bin"
-
-eval "$(starship init zsh)"
-
-source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+[ -f "$(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ] && \
+  source "$(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
 
 # --- MATRIX SCREENSAVER ---
 # Number of seconds to wait before running the screensaver

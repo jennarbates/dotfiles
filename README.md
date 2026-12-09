@@ -42,7 +42,7 @@ You need **Homebrew** and the specific **Nerd Font** installed for the icons to 
 
 # 1. Install Homebrew (if you haven't)
 ```bash
-/bin/bash -c "$(curl -fsSL [https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh](https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh))"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 # 2. Install the IBM 3270 Nerd Font
 ```bash
@@ -53,7 +53,7 @@ brew install --cask font-3270-nerd-font
 Download all the required tools in one go:
 
 ```bash
-brew install neovim ripgrep lazygit yazi aerc elinks zellij ffmpeg sevenzip jq poppler fd fzf zoxide imagemagick fastfetch bat eza stow gh
+brew install neovim ripgrep lazygit yazi aerc elinks zellij ffmpeg sevenzip jq poppler fd fzf zoxide imagemagick fastfetch bat eza stow gh starship zsh-syntax-highlighting cmatrix task taskwarrior-tui w3m
 brew install --cask ghostty nikitabobko/tap/aerospace qutebrowser
 ```
 
@@ -62,7 +62,7 @@ We use **GNU Stow** to manage symlinks. This keeps your home directory clean and
 
 # 1. Clone this repository
 ```bash
-git clone [https://github.com/jennarbates/dotfiles.git](https://github.com/jennarbates/dotfiles.git) ~/dotfiles
+git clone https://github.com/jennarbates/dotfiles.git ~/dotfiles
 ```
 
 # 2. Enter the vault
@@ -72,7 +72,7 @@ cd ~/dotfiles
 # 3. Link the configurations
 # We stow packages individually to ensure correct directory mapping
 ```bash
-stow ghostty aerospace nvim yazi starship zsh aerc elinks qutebrowser zellij
+stow ghostty aerospace nvim yazi starship zsh aerc elinks qutebrowser zellij taskrc
 ```
 
 ---
