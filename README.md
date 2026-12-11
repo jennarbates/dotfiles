@@ -53,7 +53,7 @@ brew install --cask font-3270-nerd-font
 Download all the required tools in one go:
 
 ```bash
-brew install neovim ripgrep lazygit yazi aerc elinks zellij ffmpeg sevenzip jq poppler fd fzf zoxide imagemagick fastfetch bat eza stow gh starship zsh-syntax-highlighting cmatrix task taskwarrior-tui w3m
+brew install neovim ripgrep lazygit yazi aerc felinks zellij ffmpeg sevenzip jq poppler fd fzf zoxide imagemagick fastfetch bat eza stow gh starship zsh-syntax-highlighting cmatrix task taskwarrior-tui w3m
 brew install --cask ghostty nikitabobko/tap/aerospace qutebrowser
 ```
 
