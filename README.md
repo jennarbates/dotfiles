@@ -77,6 +77,40 @@ stow ghostty aerospace nvim yazi starship zsh aerc elinks qutebrowser zellij tas
 
 ---
 
+## 🪟 Windows: The IBM PC Edition
+
+The same toolkit on a Windows PC, dressed as an early-90s IBM PC running DOS instead of a mainframe. The configs live in `windows/`.
+
+| Mac | Windows |
+| :--- | :--- |
+| Ghostty | Windows Terminal, with its CRT scanline effect |
+| IBM 3270 Nerd Font | PxPlus IBM VGA 8x16 (the VGA text-mode font) |
+| Gruvbox Hard | Amber Phosphor (default) or Vintage (the old grey DOS palette) |
+| Zsh | PowerShell 7 |
+| Boxy 3270 prompt | DOS prompt: `C:\Users\jenna\dev (main)>` with an underscore cursor |
+
+`z`, `y`, `ll`, `cat` and `Ctrl + R` work the same. The VGA font has no Nerd Font icons, so `ll` shows none. Cmatrix, Zellij, AeroSpace, Aerc and Qutebrowser stay Mac-only.
+
+### 1. Install Packages
+```powershell
+winget import -i windows\winget-packages.json
+```
+
+### 2. Install the Font
+Download the Windows zip of the [Ultimate Oldschool PC Font Pack](https://int10h.org/oldschool-pc-fonts/download/) (free, CC BY-SA 4.0), open `ttf - Px (pixel outline)`, right-click `PxPlus_IBM_VGA_8x16.ttf` and choose **Install**.
+
+### 3. Copy the Configs
+Windows has no Stow, so copy the files into place from the repo folder:
+```powershell
+New-Item -ItemType Directory -Force ~\.config, ~\Documents\PowerShell
+Copy-Item windows\starship.toml ~\.config\starship.toml
+Copy-Item windows\Microsoft.PowerShell_profile.ps1 ~\Documents\PowerShell\
+Copy-Item windows\windows-terminal-settings.json "$env:LOCALAPPDATA\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json"
+```
+On a different user account, change `home_symbol` in `starship.toml` to your own user folder.
+
+---
+
 ## 🎮 Controls & Cheatsheet
 
 ### 🪟 AeroSpace (Window Management)
