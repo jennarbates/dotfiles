@@ -1,0 +1,34 @@
+# DOS-style prompt for the Windows PC: C:\Users\jenna\dev (main)>
+# The Mac's boxy 3270 version is starship/.config/starship.toml in the dotfiles repo.
+
+format = """$directory$git_branch$git_status$character"""
+
+# Keep the command timer on the right, as on the Mac
+right_format = """$cmd_duration"""
+
+[directory]
+style = "white"
+format = "[$path]($style)"
+# Show the whole path, drive letter included, the way DOS did
+truncation_length = 100
+truncate_to_repo = false
+# Starship can't read environment variables here, so this is this PC's user folder
+home_symbol = 'C:\Users\jenna'
+
+[git_branch]
+style = "cyan"
+format = " [\\($branch\\)]($style)"
+
+[git_status]
+style = "bright-red"
+format = "[$all_status$ahead_behind]($style)"
+
+[cmd_duration]
+min_time = 500
+format = "[$duration](bright-black)"
+
+# DOS put the cursor straight after the >, with no space
+[character]
+format = "$symbol"
+success_symbol = "[>](white)"
+error_symbol = "[>](bright-red)"

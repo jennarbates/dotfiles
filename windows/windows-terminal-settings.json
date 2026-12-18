@@ -1,0 +1,95 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "defaultProfile": "{c4756e26-63b4-4405-94f1-ae8014c2e74d}",
+    "keybindings": [],
+    "newTabMenu":
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "antialiasingMode": "aliased",
+            "cursorShape": "underscore",
+            "experimental.retroTerminalEffect": true,
+            "font":
+            {
+                "face": "PxPlus IBM VGA 8x16",
+                "size": 24
+            },
+            "intenseTextStyle": "bright",
+            "padding": "20"
+        },
+        "list":
+        [
+            {
+                "colorScheme": "Vintage",
+                "commandline": "pwsh.exe -NoLogo",
+                "guid": "{7b5fa51d-8135-43ed-8c3b-0f714210127a}",
+                "name": "DOS",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "colorScheme": "Amber Phosphor",
+                "commandline": "pwsh.exe -NoLogo",
+                "guid": "{c4756e26-63b4-4405-94f1-ae8014c2e74d}",
+                "name": "DOS (amber)",
+                "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "name": "Amber Phosphor",
+            "background": "#140C00",
+            "foreground": "#FFB000",
+            "cursorColor": "#FFB000",
+            "selectionBackground": "#7A5200",
+            "black": "#140C00",
+            "red": "#CC7A00",
+            "green": "#CC8800",
+            "yellow": "#CC8800",
+            "blue": "#CC8800",
+            "purple": "#CC8800",
+            "cyan": "#CC8800",
+            "white": "#E69C00",
+            "brightBlack": "#7A5200",
+            "brightRed": "#FFC24D",
+            "brightGreen": "#FFB000",
+            "brightYellow": "#FFB000",
+            "brightBlue": "#FFB000",
+            "brightPurple": "#FFB000",
+            "brightCyan": "#FFB000",
+            "brightWhite": "#FFD080"
+        }
+    ],
+    "themes": []
+}
