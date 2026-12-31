@@ -203,3 +203,8 @@ magick -size 3840x2160 xc:'#1d2021' -attenuate 0.05 +noise Gaussian ~/.config/gr
 ---
 
 *Built with ❤️ and `h j k l`.*
+
+## Documentation
+
+- [Overview](docs/OVERVIEW.md)
+- [Iteration log](docs/ITERATION-LOG.md)
